@@ -7,6 +7,7 @@ function App() {
 
   return (
     <>
+    <h1>Square & Circle</h1>
     <div className="container">
       <div className="square">
         <div className="circle">
